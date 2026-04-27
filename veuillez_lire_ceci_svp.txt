@@ -1,0 +1,9 @@
+bonjour madame,
+Veuillez, s'il vous plaît,  m'excuser de vous avoir envoyé le document au lieu du lien du Ripo que vous avez demandé.
+
+j'ai réussi à installer Visual Studio code sur mon ordinateur, cependant  je n'ai pas réussi à le lier à mon compte GitHub.
+à chaque fois que j'essayais  d'initialiser le projet  github  le terminal me mettait un message d'erreur m'indiquant   que ses commandes n'existaient pas. j'ai repoussé cette tâche et continuer sur le projet  en me disant  que je vais pouvoir le faire plus tard.
+néanmoins, à cause de ma mauvaise gestion du temps,  je suis obligé de l'envoyer en tant que tel  pour au moins vous montre  que vous puissiez le corriger  même en sachant que je  vais subir un malus.
+
+encore mille et une excuse,
+Colpin Alex.
